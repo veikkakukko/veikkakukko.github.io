@@ -13,7 +13,7 @@ template and hosted on GitHub Pages.
 | Header navigation | `_data/navigation.yml` |
 | About (home), Research and CV pages | `_pages/about.md`, `_pages/research.md`, `_pages/cv.md` |
 | Projects | `_portfolio/` |
-| Profile photo | `images/profile.png` |
+| Profile photo | `images/profile.jpg` |
 | Downloadable files (PDFs) | `files/` |
 
 ## Running locally
